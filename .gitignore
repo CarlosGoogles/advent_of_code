@@ -1,0 +1,12 @@
+# Compiled binaries and build directories
+build/
+*.exe
+*.o
+*.obj
+*.out
+*.pdb
+*.ilk
+
+# OS generated files
+.DS_Store
+Thumbs.db
